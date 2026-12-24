@@ -1,0 +1,75 @@
+[gd_scene format=4 uid="uid://civ733c2kfetq"]
+
+[ext_resource type="Shader" uid="uid://b1ly453r3basy" path="res://resources/shaders/SHD_skybox.gdshader" id="1_tm8up"]
+[ext_resource type="Texture2D" uid="uid://dhomxwvfovua1" path="res://assets/textures/sky/TEX_skybox_panorama_main.png" id="2_58i30"]
+[ext_resource type="PackedScene" uid="uid://cd3jhl3vfygva" path="res://scenes/player/SCN_player.tscn" id="3_58i30"]
+[ext_resource type="PackedScene" uid="uid://ho8qo1rla7s8" path="res://assets/models/environment/grassy/OBJ_grassy_island.glb" id="4_ot71c"]
+[ext_resource type="Material" uid="uid://cddl6x25w0m3y" path="res://resources/materials/environment/grassy/MAT_mossy_grass.tres" id="5_e8iau"]
+[ext_resource type="Material" uid="uid://cyih13ebukih2" path="res://resources/materials/environment/grassy/MAT_mossy_rock.tres" id="6_2mhg0"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ot71c"]
+shader = ExtResource("1_tm8up")
+shader_parameter/cube_cross = ExtResource("2_58i30")
+shader_parameter/rotation_speed = 5.0
+
+[sub_resource type="Sky" id="Sky_tuqxb"]
+sky_material = SubResource("ShaderMaterial_ot71c")
+
+[sub_resource type="Environment" id="Environment_8vkt4"]
+background_mode = 2
+sky = SubResource("Sky_tuqxb")
+ambient_light_source = 2
+ambient_light_color = Color(0.65882355, 0.8235294, 0.99215686, 1)
+ambient_light_energy = 0.8
+fog_enabled = true
+fog_light_color = Color(0.5259409, 0.7592008, 0.9896285, 1)
+fog_density = 0.005
+fog_aerial_perspective = 0.8
+fog_sky_affect = 0.1
+fog_height_density = 0.1
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_e8iau"]
+_surfaces = [{
+"aabb": AABB(-10, 1.1600733, -10, 20, 1e-05, 20),
+"attribute_data": PackedByteArray("/////9uBWj+W9BU+/////9uBWj/bgVo//////wD//z4AAAAA/////wAAgD8A//8+/////wD//z4AAIA//////5b0FT6W9BU+/////5b0FT7bgVo//////wAAAAAA//8+/////5uBGj8A/X8+/wAA/8D/Pz+bgRo//////8v6yj7A/z8/AP8A/wD9fz7L+so+"),
+"format": 34359742495,
+"index_count": 42,
+"index_data": PackedByteArray("AgAAAAgAAAAJAAgAAAADAAkAAwABAAkAAQAKAAkACgAIAAkAAQAEAAoABAAGAAoACgALAAgACwACAAgABgALAAoACwAFAAIABgAHAAsABwAFAAsA"),
+"material": ExtResource("5_e8iau"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 12,
+"vertex_data": PackedByteArray("pETiQEh9lD8iR+LApETiQEh9lD+kROJAAAAguUh9lD8AACDBAAAgQUh9lD8AACC5AAAguUh9lD8AACBBIkfiwEh9lD8iR+LAIkfiwEh9lD+kROJAAAAgwUh9lD8AACC5CIgEQEh9lD/gAaDAYP+fQEh9lD8IiARABI0EwEh9lD9g/59A4AGgwEh9lD8EjQTA/3/9//7//7//f/3//v//v/9//f/+//+//3/9//7//7//f/3//v//v/9//f/+//+//3/9//7//7//f/3//v//v/9//f/+//+//3/9//7//7//f/3//v//v/9//f/+//+/")
+}, {
+"aabb": AABB(-10, -3.4802194, -10, 20, 4.6402926, 20),
+"attribute_data": PackedByteArray("//////4+LT+tP00//////4b+Pz9//h8//////9T+/z4AAGA//////9T+/z6A/b8+//////4+LT+neuU+/////9l6pT6neuU+/////9l6pT6tP00//////5v3fz5//h8//////9T+/z4TahI+/////5nEgj+8ZBs//////9T+/z68ZBs//////3qCmj8TahI+/////9T+/z4TahI+/////5nEgj+8ZBs//////9T+/z68ZBs//////3qCmj8TahI+/////9T+/z4TahI+/////zqZsby8ZBs//////9T+/z68ZBs//////38YVL4TahI+/////9T+/z4TahI+/////zqZsby8ZBs//////9T+/z68ZBs//////38YVL4TahI+/////3qCmj8TahI+/////9T+/z68ZBs//////5nEgj+8ZBs//////9T+/z4TahI+/////38YVL4TahI+/////9T+/z68ZBs//////zqZsby8ZBs//////9T+/z4TahI+/////38YVL4TahI+/////9T+/z68ZBs//////zqZsby8ZBs//////9T+/z4TahI+/////3qCmj8TahI+/////9T+/z68ZBs//////5nEgj+8ZBs//////9T+/z4TahI+/////3E/DT9A/f8+//////f+Hz/NPy0///////d55T5g/j8//////7v/vz4zvRI/"),
+"format": 34359742495,
+"index_count": 90,
+"index_data": PackedByteArray("AwAoAAQABAAoACkABAApAAEAAQApAAAAAAApACoAKgApACgAAAAqAAIAAgAqAAYAKgAoACsAKwAoAAMABgAqACsAKwADAAUABgArAAcABwArAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEAJAAlACYAJAAnACUA"),
+"material": ExtResource("6_2mhg0"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 44,
+"vertex_data": PackedByteArray("6OumQOq7XsDo66ZALBDsQOq7XsAAACC5AAAgueq7XsAsEOxAAAAgueq7XsCsEuzA6OumQOq7XsBn7qbAZ+6mwOq7XsBn7qbAZ+6mwOq7XsDo66ZArBLswOq7XsAAACC5AAAgQUh9lD8AACC56OumQOq7XsBn7qbALBDsQOq7XsAAACC5pETiQEh9lD8iR+LAAAAguUh9lD8AACBB6OumQOq7XsDo66ZAAAAgueq7XsAsEOxApETiQEh9lD+kROJAAAAgwUh9lD8AACC5Z+6mwOq7XsDo66ZArBLswOq7XsAAACC5IkfiwEh9lD+kROJAAAAguUh9lD8AACDBZ+6mwOq7XsBn7qbAAAAgueq7XsCsEuzAIkfiwEh9lD8iR+LApETiQEh9lD8iR+LAAAAgueq7XsCsEuzA6OumQOq7XsBn7qbAAAAguUh9lD8AACDBpETiQEh9lD+kROJALBDsQOq7XsAAACC56OumQOq7XsDo66ZAAAAgQUh9lD8AACC5IkfiwEh9lD+kROJAAAAgueq7XsAsEOxAZ+6mwOq7XsDo66ZAAAAguUh9lD8AACBBIkfiwEh9lD8iR+LArBLswOq7XsAAACC5Z+6mwOq7XsBn7qbAAAAgwUh9lD8AACC5yIfDP+q7XsBsFmzAbBFsQOq7XsDIh8M/wJHDv+q7XsBsEWxAbBZswOq7XsDAkcO/AoAAAP7//z8CgAAA/v//PwKAAAD+//8/AoAAAP7//z8CgAAA/v//PwKAAAD+//8/AoAAAP7//z8CgAAA/v//P3LbqkAAAEDtctuqQAAAQO1y26pAAABA7XLbqkAAAEDtyJpyW/7/vtLImnJb/v++0siaclv+/77SyJpyW/7/vtJPP3FbAAC9Ek8/cVsAAL0STz9xWwAAvRJPP3FbAAC9Eowkxxr9/zwtjCTHGv3/PC2MJMca/f88LYwkxxr9/zwtc9vJGn/a/j9z28kaf9r+P3PbyRp/2v4/c9vJGn/a/j+owHNb/v8/7ajAc1v+/z/tqMBzW/7/P+2owHNb/v8/7TdlcluC2v+/N2VyW4La/783ZXJbgtr/vzdlcluC2v+/jSSmQPv/vxKNJKZA+/+/Eo0kpkD7/78SjSSmQPv/vxICgAAA/v//PwKAAAD+//8/AoAAAP7//z8CgAAA/v//Pw==")
+}]
+
+[node name="Main" type="Node" unique_id=840599037]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=59342250]
+environment = SubResource("Environment_8vkt4")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1321130157]
+transform = Transform3D(1, 0, 0, 0, 0.052527517, 0.99861944, 0, -0.99861944, 0.052527517, 0, 7.5632324, 0)
+light_energy = 0.4
+
+[node name="Player" parent="." unique_id=329179104 instance=ExtResource("3_58i30")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4.193211, 0)
+
+[node name="OBJ_grassy_island" parent="." unique_id=147635552 instance=ExtResource("4_ot71c")]
+
+[node name="GEO_main" parent="OBJ_grassy_island" index="0" unique_id=2085189787]
+mesh = SubResource("ArrayMesh_e8iau")
+metadata/vs_orig_overrides = [null, null]
+metadata/vs_restore_applied = true
+
+[editable path="OBJ_grassy_island"]

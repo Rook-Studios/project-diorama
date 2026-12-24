@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://cyih13ebukih2"]
+
+[ext_resource type="Shader" uid="uid://ttfsj275vu00" path="res://resources/shaders/SHD_three_point_filter.gdshader" id="1_yguum"]
+[ext_resource type="Texture2D" uid="uid://c5samnjqxjww5" path="res://assets/textures/environments/grassy/TEX_mossy_rock.png" id="2_yguum"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_yguum")
+shader_parameter/albedo = ExtResource("2_yguum")
+shader_parameter/flip = true
