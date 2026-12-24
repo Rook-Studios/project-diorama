@@ -1,2 +1,7 @@
-# project-diorama
-Rook Studios project in incredibly early development.
+**A Rook Studios game in incredibly early development. This README serves as a basic concept for the game's narrative, progression, and scope. Any information written here should not be taken as final, and can change at any time.**
+
+In this game, you play as a budding photographer/researcher who has travelled to a set of sky islands in search for an as-yet undocumented creature. To find it, the player must explore a few islands, taking photos of a lot of the creatures on them, to then unlock the next island, repeating until they get to the last island, where the rare creature is found.
+
+The game will feature at least four islands, likely around 5-7, each containing a small-medium sized unique environment with its own theming, aesthetic, and creatures. these creatures will be at least 20 in number in total, with at least three unique ones on each island, with the possible exception of the final island, which will only contain one.
+
+The game will feature a mostly intrinsic progression, with a few badges/achievements for researching all creatures on a given island, as well as some unique ones as yet undecided. these will reward intrinsic players and achievement hunters, but the game will be completeable without needing all badges, to also allow more chill players to play as well. There is a possibility for things like camera upgrades as the game progresses, but this is equally likely to not happen based on scope and development time.
